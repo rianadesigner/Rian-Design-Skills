@@ -1,0 +1,4 @@
+interface:
+  display_name: "clone video"
+  short_description: "用 Hypit 复刻参考视频，调整人物、文案、素材与动效"
+  default_prompt: "使用 $clone video，按我提供的参考视频和修改要求开始复刻。"

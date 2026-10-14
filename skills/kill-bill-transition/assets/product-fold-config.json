@@ -1,0 +1,36 @@
+{
+  "mode": "product-fold",
+  "source": "assets/product-stage.png",
+  "foreground": "assets/product-foreground.png",
+  "audio": null,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 8.0,
+  "foldStart": 1.5,
+  "foldDuration": 1.28,
+  "horizon": 0.56,
+  "background": {
+    "top": "#E6ECEB",
+    "horizon": "#CAD8D4",
+    "bottom": "#172B29"
+  },
+  "subjectWidth": 0.65,
+  "subjectHeight": 0.43,
+  "subjectCenterX": 0.5,
+  "subjectBottom": 0.56,
+  "sunEnabled": false,
+  "birdsEnabled": false,
+  "reflectionEnabled": false,
+  "reflectionStart": 2.8,
+  "reflectionFade": 0.45,
+  "reflectionDepth": 0.25,
+  "reflectionOpacity": 0.55,
+  "reflectionBrightness": 0.9,
+  "rippleAmplitude": 0.003,
+  "branding": {
+    "type": "none"
+  },
+  "decorations": [],
+  "keyframes": [0.0, 1.5, 1.8, 2.1, 2.4, 2.7, 3.0, 3.4, 4.0, 4.5, 6.0, 7.9]
+}

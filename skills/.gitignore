@@ -1,0 +1,19 @@
+# Runtime and machine-local files
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example
+.credentials
+.credentials.*
+*.pem
+*.key
+output/
+outputs/
+tmp/
+*.probe.json
+*.manifest.json
+*.contact.jpg

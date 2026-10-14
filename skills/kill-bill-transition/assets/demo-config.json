@@ -1,0 +1,26 @@
+{
+  "purpose": "Original geometry algorithm test only. Not a reference recreation or production footage.",
+  "style": "city-sky",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "motionDuration": 1.0,
+  "bgDuration": 0.6,
+  "titleDuration": 1.6,
+  "sunDuration": 1.6,
+  "posterDuration": 1.4,
+  "bgStart": "#e8110e",
+  "bgEnd": "#ffd139",
+  "titleColor": "#ffffff",
+  "shots": [
+    {
+      "title": "NORTH CITY"
+    },
+    {
+      "title": "WEST CITY"
+    },
+    {
+      "title": "EAST CITY"
+    }
+  ]
+}

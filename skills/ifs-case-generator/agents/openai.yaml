@@ -1,0 +1,7 @@
+interface:
+  display_name: "if Studio 案例生成"
+  short_description: "核验官方 Skill，自动分步生成、补强并验收画布案例"
+  default_prompt: "使用 $ifs-case-generator 读取案例路径；先登记输入并清除参考图中无来源、仅推测或无法确认的描述，保留用户独立提供的事实和明确目标改变，再核验所有 @技能仅来自官方技能页。无步骤则自动拆分并继续追问，只问阻塞项；图片 qwen-image-3.0→wan2.7，视频默认 wan3.0。"
+
+policy:
+  allow_implicit_invocation: true

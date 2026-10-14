@@ -1,0 +1,19 @@
+{
+  "purpose": "Production template: replace source and foreground with your own aligned assets.",
+  "style": "city-sky",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "foreground_mode": "live-mask",
+  "motionDuration": 1.5,
+  "bgDuration": 0.6,
+  "titleDuration": 1.6,
+  "sunDuration": 1.6,
+  "posterDuration": 2.0,
+  "bgStart": "#e8110e",
+  "bgEnd": "#ffd139",
+  "titleColor": "#ffffff",
+  "shots": [
+    {"title": "YOUR CITY", "source": "city.mp4", "foreground": "city-foreground.png", "source_start": 0}
+  ]
+}
